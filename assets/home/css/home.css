@@ -92,11 +92,15 @@ h1.section {
 }
 
 .profile-image {
+  display: block;
   width: 100%;
   height: auto;
-  max-width: 170px;
+  max-width: 165px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
   border-radius: 10px;
-  margin-bottom: 18px;
+  margin: 0 auto 18px;
 }
 
 .profile-link {
@@ -391,7 +395,6 @@ h1.section {
   }
 
   .profile-image {
-    max-width: 136px;
     margin-bottom: 12px;
   }
 
