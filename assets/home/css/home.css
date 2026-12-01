@@ -157,8 +157,9 @@ h1.section {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: contain;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: center;
   border-radius: 5px;
   margin-bottom: 6px;
 }
