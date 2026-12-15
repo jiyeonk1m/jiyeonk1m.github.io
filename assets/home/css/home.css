@@ -88,7 +88,7 @@ h1.section {
 
 .profile-text {
   margin-bottom: 20px;
-  text-align: justify;
+  text-align: left;
 }
 
 .profile-image {
@@ -110,6 +110,38 @@ h1.section {
 
 .profile-link .sep {
   padding: 0 6px;
+}
+
+@media (min-width: 576px) {
+  .profile {
+    padding-bottom: 28px;
+  }
+
+  .profile > div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .profile-link,
+  .profile-email {
+    margin: auto 0 0;
+  }
+}
+
+@media (min-width: 992px) {
+  .profile-image {
+    aspect-ratio: 8 / 9;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .profile-link a {
+    display: block;
+  }
+
+  .profile-link .sep {
+    display: none;
+  }
 }
 
 /* ------------------------------------------------------------ layout ---- */
@@ -411,7 +443,6 @@ h1.section {
   }
 
   .profile-text {
-    text-align: left;
     margin-bottom: 16px;
   }
 
